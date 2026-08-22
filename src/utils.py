@@ -1,11 +1,15 @@
-﻿def square(n):
-    return n * n
+﻿from utils import square, is_even, celsius_to_fahrenheit
 
+def greet(name):
+    return f"Hello, {name}!"
 
-def is_even(n):
-    return n % 2 == 0
+number = float(input("Enter a number: "))
 
+print("Square:", square(number))
 
-def celsius_to_fahrenheit(c):
-    return (c * 9 / 5) + 32
+if is_even(number):
+    print("Even: True")
+else:
+    print("Even: False")
 
+print("Fahrenheit:", celsius_to_fahrenheit(number))
